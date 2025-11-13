@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/customers/:path*",
+      "destination": "/api/index.js"
+    }
+  ]
+}
